@@ -1,0 +1,22 @@
+{
+  "name": "Preguntá vos",
+  "short_name": "Preguntá vos",
+  "description": "Un juego de trivia para dos, con tus propias categorías y preguntas.",
+  "lang": "es",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#40444d",
+  "theme_color": "#40444d",
+  "icons": [
+    { "src": "/iconos/icono-192.png", "sizes": "192x192", "type": "image/png" },
+    { "src": "/iconos/icono-512.png", "sizes": "512x512", "type": "image/png" },
+    {
+      "src": "/iconos/icono-maskable-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ]
+}

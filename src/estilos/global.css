@@ -1,0 +1,59 @@
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html,
+body {
+  height: 100%;
+}
+
+body {
+  min-height: 100dvh;
+  background: var(--color-fondo);
+  color: var(--color-texto);
+  font-family: var(--fuente-base);
+  font-size: var(--texto-base);
+  line-height: 1.4;
+  -webkit-font-smoothing: antialiased;
+}
+
+#app {
+  min-height: 100dvh;
+}
+
+/* Los dos botones que se repiten en todo el juego: el principal de cada
+   pantalla (verde) y el secundario (con borde). Cada pantalla les pone el
+   tamaño. */
+.boton-principal,
+.boton-secundario {
+  font-family: inherit;
+  font-weight: 900;
+  letter-spacing: 0.06em;
+  cursor: pointer;
+  transition:
+    transform 0.15s ease,
+    opacity 0.2s ease;
+}
+.boton-principal {
+  border: none;
+  background: var(--color-acierto);
+  color: var(--blanco);
+  box-shadow: var(--sombra-boton);
+}
+.boton-secundario {
+  border: 2px solid var(--color-borde-fuerte);
+  background: none;
+  color: var(--color-texto);
+}
+.boton-principal:active:not(:disabled),
+.boton-secundario:active:not(:disabled) {
+  transform: scale(0.98);
+}
+.boton-principal:disabled {
+  opacity: 0.4;
+  cursor: default;
+}

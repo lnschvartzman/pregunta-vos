@@ -1,0 +1,857 @@
+{
+  "nombre": "Base",
+  "categorias": [
+    {
+      "nombre": "Geografía",
+      "color": "#1675cf",
+      "icono": "🌎",
+      "preguntas": [
+        {
+          "texto": "¿Cuál es el océano más grande del planeta?",
+          "correcta": "Pacífico",
+          "incorrectas": ["Atlántico", "Índico", "Ártico"]
+        },
+        {
+          "texto": "¿Cuál es el río más caudaloso del mundo?",
+          "correcta": "Amazonas",
+          "incorrectas": ["Nilo", "Misisipi", "Yangtsé"]
+        },
+        {
+          "texto": "¿Cuál es la capital de Australia?",
+          "correcta": "Canberra",
+          "incorrectas": ["Sídney", "Melbourne", "Perth"]
+        },
+        {
+          "texto": "¿En qué país está el salar de Uyuni?",
+          "correcta": "Bolivia",
+          "incorrectas": ["Chile", "Perú", "Argentina"]
+        },
+        {
+          "texto": "¿Cuál es el país sin salida al mar más grande del mundo?",
+          "correcta": "Kazajistán",
+          "incorrectas": ["Mongolia", "Bolivia", "Chad"]
+        },
+        {
+          "texto": "¿Cuál es el país más grande del mundo por superficie?",
+          "correcta": "Rusia",
+          "incorrectas": ["Canadá", "China", "Estados Unidos"]
+        },
+        {
+          "texto": "¿En qué continente está Kenia?",
+          "correcta": "África",
+          "incorrectas": ["Asia", "Oceanía", "América"]
+        },
+        {
+          "texto": "¿Cuál es la capital de España?",
+          "correcta": "Madrid",
+          "incorrectas": ["Barcelona", "Sevilla", "Lisboa"]
+        },
+        {
+          "texto": "¿Cuál es la montaña más alta del mundo sobre el nivel del mar?",
+          "correcta": "Everest",
+          "incorrectas": ["K2", "Aconcagua", "Kilimanjaro"]
+        },
+        {
+          "texto": "¿Qué país tiene forma de bota?",
+          "correcta": "Italia",
+          "incorrectas": ["Grecia", "España", "Portugal"]
+        },
+        {
+          "texto": "¿Cuál es el desierto cálido más grande del mundo?",
+          "correcta": "Sahara",
+          "incorrectas": ["Gobi", "Atacama", "Kalahari"]
+        },
+        {
+          "texto": "¿De qué país es esta bandera?",
+          "imagen": "/assets/imagenes/bandera-japon.png",
+          "correcta": "Japón",
+          "incorrectas": ["Corea del Sur", "China", "Bangladés"]
+        },
+        {
+          "texto": "¿Cuál es la capital de Egipto?",
+          "correcta": "El Cairo",
+          "incorrectas": ["Alejandría", "Casablanca", "Túnez"]
+        },
+        {
+          "texto": "¿Cuál es la capital de Canadá?",
+          "correcta": "Ottawa",
+          "incorrectas": ["Toronto", "Montreal", "Vancouver"]
+        },
+        {
+          "texto": "¿Qué cataratas comparten Argentina y Brasil?",
+          "correcta": "Iguazú",
+          "incorrectas": ["Niágara", "Victoria", "Salto Ángel"]
+        },
+        {
+          "texto": "¿Qué dos países comparten el lago Titicaca?",
+          "correcta": "Perú y Bolivia",
+          "incorrectas": ["Chile y Bolivia", "Perú y Ecuador", "Perú y Chile"]
+        },
+        {
+          "texto": "¿Cuál es el río más largo de Europa?",
+          "correcta": "Volga",
+          "incorrectas": ["Danubio", "Rin", "Sena"]
+        },
+        {
+          "texto": "¿En qué país está la ciudad de Marrakech?",
+          "correcta": "Marruecos",
+          "incorrectas": ["Argelia", "Túnez", "Egipto"]
+        },
+        {
+          "texto": "¿Cuál es el país más pequeño del mundo?",
+          "correcta": "Vaticano",
+          "incorrectas": ["Mónaco", "San Marino", "Liechtenstein"]
+        },
+        {
+          "texto": "¿En qué país está este lugar?",
+          "imagen": "/assets/imagenes/machu-picchu.jpg",
+          "correcta": "Perú",
+          "incorrectas": ["Bolivia", "Ecuador", "México"]
+        },
+        {
+          "texto": "¿Qué estrecho separa Europa de África?",
+          "correcta": "Gibraltar",
+          "incorrectas": ["Bósforo", "Magallanes", "Ormuz"]
+        },
+        {
+          "texto": "¿En qué país está el monte Kilimanjaro?",
+          "correcta": "Tanzania",
+          "incorrectas": ["Kenia", "Uganda", "Etiopía"]
+        },
+        {
+          "texto": "¿Cuál es el desierto no polar más árido del mundo?",
+          "correcta": "Atacama",
+          "incorrectas": ["Sahara", "Gobi", "Namib"]
+        },
+        {
+          "texto": "¿Cuál es el río más largo de Asia?",
+          "correcta": "Yangtsé",
+          "incorrectas": ["Mekong", "Ganges", "Éufrates"]
+        },
+        {
+          "texto": "¿Cuál es la capital de Mongolia?",
+          "correcta": "Ulán Bator",
+          "incorrectas": ["Astaná", "Biskek", "Taskent"]
+        }
+      ]
+    },
+    {
+      "nombre": "Ciencia",
+      "color": "#1fc968",
+      "icono": "🔬",
+      "preguntas": [
+        {
+          "texto": "¿Qué planeta es conocido como el planeta rojo?",
+          "correcta": "Marte",
+          "incorrectas": ["Júpiter", "Venus", "Mercurio"]
+        },
+        {
+          "texto": "¿Cuál es el símbolo químico del oro?",
+          "correcta": "Au",
+          "incorrectas": ["Ag", "Pb", "Fe"]
+        },
+        {
+          "texto": "¿Qué órgano del cuerpo humano produce la insulina?",
+          "correcta": "Páncreas",
+          "incorrectas": ["Hígado", "Riñón", "Estómago"]
+        },
+        {
+          "texto": "¿Cuál es el gas más abundante en la atmósfera terrestre?",
+          "correcta": "Nitrógeno",
+          "incorrectas": ["Oxígeno", "Argón", "Hidrógeno"]
+        },
+        {
+          "texto": "¿Qué científico mexicano ganó el Premio Nobel de Química en 1995?",
+          "correcta": "Mario Molina",
+          "incorrectas": [
+            "Luis Miramontes",
+            "Guillermo Haro",
+            "Rodolfo Neri Vela"
+          ]
+        },
+        {
+          "texto": "¿Cuántas patas tiene una araña?",
+          "correcta": "8",
+          "incorrectas": ["6", "10", "12"]
+        },
+        {
+          "texto": "¿Qué gas liberan las plantas durante la fotosíntesis?",
+          "correcta": "Oxígeno",
+          "incorrectas": ["Dióxido de carbono", "Nitrógeno", "Hidrógeno"]
+        },
+        {
+          "texto": "¿Cuál es el planeta más cercano al Sol?",
+          "correcta": "Mercurio",
+          "incorrectas": ["Venus", "Marte", "La Tierra"]
+        },
+        {
+          "texto": "¿Cuál es el hueso más largo del cuerpo humano?",
+          "correcta": "Fémur",
+          "incorrectas": ["Tibia", "Húmero", "Radio"]
+        },
+        {
+          "texto": "¿A qué temperatura se congela el agua, en grados Celsius?",
+          "correcta": "0 °C",
+          "incorrectas": ["4 °C", "10 °C", "-10 °C"]
+        },
+        {
+          "texto": "¿Cuál es el animal más grande del mundo?",
+          "correcta": "Ballena azul",
+          "incorrectas": ["Elefante africano", "Tiburón ballena", "Cachalote"]
+        },
+        {
+          "texto": "¿Qué molécula representa este dibujo?",
+          "imagen": "/assets/imagenes/adn.png",
+          "correcta": "ADN",
+          "incorrectas": ["Proteína", "Glucosa", "Celulosa"]
+        },
+        {
+          "texto": "¿Qué científico formuló la ley de la gravitación universal?",
+          "correcta": "Isaac Newton",
+          "incorrectas": [
+            "Galileo Galilei",
+            "Albert Einstein",
+            "Nicolás Copérnico"
+          ]
+        },
+        {
+          "texto": "¿Quién descubrió la penicilina?",
+          "correcta": "Alexander Fleming",
+          "incorrectas": ["Louis Pasteur", "Robert Koch", "Edward Jenner"]
+        },
+        {
+          "texto": "¿En qué islas observó Darwin los famosos pinzones de su teoría?",
+          "correcta": "Galápagos",
+          "incorrectas": ["Canarias", "Hawái", "Baleares"]
+        },
+        {
+          "texto": "¿Qué alimento, originario de los Andes, se cultiva hoy en todo el mundo?",
+          "correcta": "Papa",
+          "incorrectas": ["Arroz", "Trigo", "Soja"]
+        },
+        {
+          "texto": "¿Cuál es el elemento químico más abundante del universo?",
+          "correcta": "Hidrógeno",
+          "incorrectas": ["Helio", "Oxígeno", "Carbono"]
+        },
+        {
+          "texto": "¿Qué grupo sanguíneo se considera donante universal?",
+          "correcta": "0 negativo",
+          "incorrectas": ["AB positivo", "A negativo", "B positivo"]
+        },
+        {
+          "texto": "¿Qué vitamina produce la piel cuando recibe luz solar?",
+          "correcta": "Vitamina D",
+          "incorrectas": ["Vitamina A", "Vitamina C", "Vitamina B12"]
+        },
+        {
+          "texto": "¿Qué animal es este?",
+          "imagen": "/assets/imagenes/ajolote.jpg",
+          "correcta": "Ajolote",
+          "incorrectas": ["Renacuajo", "Iguana", "Camaleón"]
+        },
+        {
+          "texto": "¿Qué parte de la célula contiene el material genético?",
+          "correcta": "Núcleo",
+          "incorrectas": ["Membrana", "Citoplasma", "Ribosoma"]
+        },
+        {
+          "texto": "¿Qué científica descubrió el polonio y el radio?",
+          "correcta": "Marie Curie",
+          "incorrectas": ["Rosalind Franklin", "Lise Meitner", "Ada Lovelace"]
+        },
+        {
+          "texto": "¿En qué país está el radiotelescopio ALMA?",
+          "correcta": "Chile",
+          "incorrectas": ["Perú", "Argentina", "Bolivia"]
+        },
+        {
+          "texto": "¿Cuántos corazones tiene un pulpo?",
+          "correcta": "3",
+          "incorrectas": ["1", "2", "4"]
+        },
+        {
+          "texto": "¿Cuál es el metal más abundante en la corteza terrestre?",
+          "correcta": "Aluminio",
+          "incorrectas": ["Hierro", "Cobre", "Calcio"]
+        }
+      ]
+    },
+    {
+      "nombre": "Historia",
+      "color": "#f8de41",
+      "icono": "📜",
+      "preguntas": [
+        {
+          "texto": "¿En qué año pisó el ser humano la Luna por primera vez?",
+          "correcta": "1969",
+          "incorrectas": ["1959", "1965", "1974"]
+        },
+        {
+          "texto": "¿Qué civilización construyó las pirámides de Guiza?",
+          "correcta": "Egipcia",
+          "incorrectas": ["Maya", "Romana", "Persa"]
+        },
+        {
+          "texto": "¿En qué año cayó el Muro de Berlín?",
+          "correcta": "1989",
+          "incorrectas": ["1979", "1985", "1991"]
+        },
+        {
+          "texto": "¿Cuál fue el primer país de América Latina en independizarse?",
+          "correcta": "Haití",
+          "incorrectas": ["México", "Argentina", "Venezuela"]
+        },
+        {
+          "texto": "¿Qué tratado de 1494 repartió las tierras de América entre España y Portugal?",
+          "correcta": "Tordesillas",
+          "incorrectas": ["Versalles", "Utrecht", "Westfalia"]
+        },
+        {
+          "texto": "¿Quién fue el primer presidente de Estados Unidos?",
+          "correcta": "George Washington",
+          "incorrectas": ["Abraham Lincoln", "Thomas Jefferson", "John Adams"]
+        },
+        {
+          "texto": "¿En qué año comenzó la Segunda Guerra Mundial?",
+          "correcta": "1939",
+          "incorrectas": ["1914", "1941", "1945"]
+        },
+        {
+          "texto": "¿Qué barco se hundió en 1912 tras chocar con un iceberg?",
+          "correcta": "Titanic",
+          "incorrectas": ["Lusitania", "Britannic", "Olympic"]
+        },
+        {
+          "texto": "¿Qué navegante llegó a América en 1492?",
+          "correcta": "Cristóbal Colón",
+          "incorrectas": ["Américo Vespucio", "Magallanes", "Vasco da Gama"]
+        },
+        {
+          "texto": "¿Qué emperador francés fue derrotado en Waterloo?",
+          "correcta": "Napoleón",
+          "incorrectas": ["Luis XIV", "Luis XVI", "Carlomagno"]
+        },
+        {
+          "texto": "¿Qué pueblo nórdico navegaba en barcos llamados drakares?",
+          "correcta": "Vikingos",
+          "incorrectas": ["Celtas", "Godos", "Hunos"]
+        },
+        {
+          "texto": "¿Qué líder indio promovió la no violencia contra el dominio británico?",
+          "correcta": "Mahatma Gandhi",
+          "incorrectas": [
+            "Nelson Mandela",
+            "Jawaharlal Nehru",
+            "Martin Luther King"
+          ]
+        },
+        {
+          "texto": "¿Qué civilización construyó este anfiteatro?",
+          "imagen": "/assets/imagenes/coliseo.jpg",
+          "correcta": "Romana",
+          "incorrectas": ["Griega", "Etrusca", "Egipcia"]
+        },
+        {
+          "texto": "¿En qué año comenzó la Revolución francesa?",
+          "correcta": "1789",
+          "incorrectas": ["1776", "1815", "1848"]
+        },
+        {
+          "texto": "¿Quién fue el primer emperador romano?",
+          "correcta": "Augusto",
+          "incorrectas": ["Julio César", "Nerón", "Calígula"]
+        },
+        {
+          "texto": "¿Qué pueblo inventó la escritura cuneiforme?",
+          "correcta": "Los sumerios",
+          "incorrectas": ["Los egipcios", "Los fenicios", "Los griegos"]
+        },
+        {
+          "texto": "¿Qué prócer cruzó los Andes en 1817 para liberar Chile?",
+          "correcta": "San Martín",
+          "incorrectas": [
+            "Simón Bolívar",
+            "Antonio J. de Sucre",
+            "José Artigas"
+          ]
+        },
+        {
+          "texto": "¿Qué canal se inauguró en 1914 para unir el Atlántico y el Pacífico?",
+          "correcta": "Canal de Panamá",
+          "incorrectas": ["Canal de Suez", "Canal de Kiel", "Canal de Corinto"]
+        },
+        {
+          "texto": "¿Qué ciudad romana sepultó el Vesubio en el año 79?",
+          "correcta": "Pompeya",
+          "incorrectas": ["Cartago", "Troya", "Esparta"]
+        },
+        {
+          "texto": "¿Qué reina de Egipto fue aliada de Marco Antonio?",
+          "correcta": "Cleopatra",
+          "incorrectas": ["Nefertiti", "Hatshepsut", "Nefertari"]
+        },
+        {
+          "texto": "¿Cómo se llamó el enfrentamiento entre EE. UU. y la URSS tras 1945?",
+          "correcta": "Guerra Fría",
+          "incorrectas": ["Guerra de Corea", "Gran Guerra", "Guerra del Golfo"]
+        },
+        {
+          "texto": "¿Qué civilización construyó esta pirámide?",
+          "imagen": "/assets/imagenes/chichen-itza.jpg",
+          "correcta": "Maya",
+          "incorrectas": ["Azteca", "Inca", "Olmeca"]
+        },
+        {
+          "texto": "¿En qué año cayó Constantinopla en manos de los otomanos?",
+          "correcta": "1453",
+          "incorrectas": ["1204", "1492", "1517"]
+        },
+        {
+          "texto": "¿Quién fue el último zar de Rusia?",
+          "correcta": "Nicolás II",
+          "incorrectas": ["Alejandro III", "Pedro I", "Iván IV"]
+        },
+        {
+          "texto": "¿Qué pueblo construyó la ciudad de Petra, en Jordania?",
+          "correcta": "Los nabateos",
+          "incorrectas": ["Los romanos", "Los persas", "Los fenicios"]
+        }
+      ]
+    },
+    {
+      "nombre": "Deportes",
+      "color": "#ff9600",
+      "icono": "⚽",
+      "preguntas": [
+        {
+          "texto": "¿Cuántos jugadores por equipo hay en el campo en un partido de fútbol?",
+          "correcta": "11",
+          "incorrectas": ["9", "10", "12"]
+        },
+        {
+          "texto": "¿Cada cuántos años se juega la Copa Mundial de Fútbol?",
+          "correcta": "4",
+          "incorrectas": ["2", "3", "5"]
+        },
+        {
+          "texto": "¿Qué país ganó el primer Mundial de fútbol, en 1930?",
+          "correcta": "Uruguay",
+          "incorrectas": ["Argentina", "Brasil", "Italia"]
+        },
+        {
+          "texto": "¿En qué ciudad se hicieron los primeros Juegos Olímpicos modernos?",
+          "correcta": "Atenas",
+          "incorrectas": ["París", "Londres", "Roma"]
+        },
+        {
+          "texto": "¿En qué país se inventó el vóleibol?",
+          "correcta": "Estados Unidos",
+          "incorrectas": ["Brasil", "Japón", "Italia"]
+        },
+        {
+          "texto": "¿Cuántos puntos vale un triple en básquetbol?",
+          "correcta": "3",
+          "incorrectas": ["1", "2", "4"]
+        },
+        {
+          "texto": "¿En qué deporte se juega el torneo de Wimbledon?",
+          "correcta": "Tenis",
+          "incorrectas": ["Golf", "Críquet", "Bádminton"]
+        },
+        {
+          "texto": "¿Cuántos anillos tiene el símbolo olímpico?",
+          "correcta": "5",
+          "incorrectas": ["4", "6", "7"]
+        },
+        {
+          "texto": "¿En qué deporte se hizo famoso Michael Jordan?",
+          "correcta": "Básquetbol",
+          "incorrectas": ["Tenis", "Golf", "Fútbol americano"]
+        },
+        {
+          "texto": "¿Cuántos minutos dura cada tiempo de un partido de fútbol?",
+          "correcta": "45",
+          "incorrectas": ["30", "40", "60"]
+        },
+        {
+          "texto": "¿En qué deporte se compite en el Tour de Francia?",
+          "correcta": "Ciclismo",
+          "incorrectas": ["Automovilismo", "Atletismo", "Motociclismo"]
+        },
+        {
+          "texto": "¿En qué deporte se lanza una jabalina?",
+          "correcta": "Atletismo",
+          "incorrectas": ["Natación", "Esgrima", "Gimnasia"]
+        },
+        {
+          "texto": "¿Qué deporte se juega en este campo?",
+          "imagen": "/assets/imagenes/beisbol.jpg",
+          "correcta": "Béisbol",
+          "incorrectas": ["Críquet", "Fútbol americano", "Rugby"]
+        },
+        {
+          "texto": "¿En qué país nació el judo?",
+          "correcta": "Japón",
+          "incorrectas": ["China", "Corea del Sur", "Tailandia"]
+        },
+        {
+          "texto": "¿A qué futbolista argentino le dicen «la Pulga»?",
+          "correcta": "Lionel Messi",
+          "incorrectas": ["Diego Maradona", "Sergio Agüero", "Ángel Di María"]
+        },
+        {
+          "texto": "¿Qué piloto brasileño, tres veces campeón de Fórmula 1, murió en 1994?",
+          "correcta": "Ayrton Senna",
+          "incorrectas": [
+            "Nelson Piquet",
+            "Emerson Fittipaldi",
+            "Rubens Barrichello"
+          ]
+        },
+        {
+          "texto": "¿En qué deporte se golpea un volante con una raqueta?",
+          "correcta": "Bádminton",
+          "incorrectas": ["Squash", "Pádel", "Tenis de mesa"]
+        },
+        {
+          "texto": "¿Qué atleta ganó los 100 metros en tres Juegos Olímpicos seguidos?",
+          "correcta": "Usain Bolt",
+          "incorrectas": ["Carl Lewis", "Asafa Powell", "Yohan Blake"]
+        },
+        {
+          "texto": "¿Qué ciudad organizó los Juegos Olímpicos de 2016?",
+          "correcta": "Río de Janeiro",
+          "incorrectas": ["Londres", "Tokio", "Pekín"]
+        },
+        {
+          "texto": "¿Qué boxeador se hacía llamar «el más grande»?",
+          "correcta": "Muhammad Ali",
+          "incorrectas": ["Mike Tyson", "Joe Frazier", "George Foreman"]
+        },
+        {
+          "texto": "¿Cuántos metros de largo tiene una piscina olímpica?",
+          "correcta": "50",
+          "incorrectas": ["25", "75", "100"]
+        },
+        {
+          "texto": "¿A qué deporte pertenecen estos palos y este campo?",
+          "imagen": "/assets/imagenes/criquet.jpg",
+          "correcta": "Críquet",
+          "incorrectas": ["Béisbol", "Polo", "Hockey"]
+        },
+        {
+          "texto": "¿En qué año se jugó el primer Mundial de fútbol femenino de la FIFA?",
+          "correcta": "1991",
+          "incorrectas": ["1971", "1983", "1999"]
+        },
+        {
+          "texto": "¿Cuántos jugadores por equipo hay en el agua en un partido de waterpolo?",
+          "correcta": "7",
+          "incorrectas": ["5", "6", "8"]
+        },
+        {
+          "texto": "¿Qué deporte es, por decreto, el deporte nacional de Argentina?",
+          "correcta": "Pato",
+          "incorrectas": ["Fútbol", "Polo", "Rugby"]
+        }
+      ]
+    },
+    {
+      "nombre": "Arte",
+      "color": "#f52733",
+      "icono": "🎨",
+      "preguntas": [
+        {
+          "texto": "¿Quién pintó la «Mona Lisa»?",
+          "correcta": "Leonardo da Vinci",
+          "incorrectas": ["Miguel Ángel", "Rafael", "Botticelli"]
+        },
+        {
+          "texto": "¿Qué pintora mexicana es famosa por sus autorretratos?",
+          "correcta": "Frida Kahlo",
+          "incorrectas": [
+            "Remedios Varo",
+            "María Izquierdo",
+            "Leonora Carrington"
+          ]
+        },
+        {
+          "texto": "¿Quién escribió «Cien años de soledad»?",
+          "correcta": "García Márquez",
+          "incorrectas": ["Vargas Llosa", "Julio Cortázar", "Isabel Allende"]
+        },
+        {
+          "texto": "¿Qué arquitecto diseñó la Sagrada Familia de Barcelona?",
+          "correcta": "Antoni Gaudí",
+          "incorrectas": ["Le Corbusier", "Oscar Niemeyer", "Frank Gehry"]
+        },
+        {
+          "texto": "¿Quién pintó «La joven de la perla»?",
+          "correcta": "Vermeer",
+          "incorrectas": ["Rembrandt", "Rubens", "Van Gogh"]
+        },
+        {
+          "texto": "¿Quién pintó «La noche estrellada»?",
+          "correcta": "Van Gogh",
+          "incorrectas": ["Monet", "Picasso", "Dalí"]
+        },
+        {
+          "texto": "¿Quién escribió «Don Quijote de la Mancha»?",
+          "correcta": "Cervantes",
+          "incorrectas": ["Lope de Vega", "Quevedo", "Calderón"]
+        },
+        {
+          "texto": "¿Quién pintó la bóveda de la Capilla Sixtina?",
+          "correcta": "Miguel Ángel",
+          "incorrectas": ["Rafael", "Leonardo da Vinci", "Botticelli"]
+        },
+        {
+          "texto": "¿Quién escribió «Romeo y Julieta»?",
+          "correcta": "Shakespeare",
+          "incorrectas": ["Molière", "Dante", "Goethe"]
+        },
+        {
+          "texto": "¿Qué pintor español es famoso por el cubismo?",
+          "correcta": "Pablo Picasso",
+          "incorrectas": [
+            "Salvador Dalí",
+            "Francisco de Goya",
+            "Diego Velázquez"
+          ]
+        },
+        {
+          "texto": "¿Qué color se obtiene al mezclar azul y amarillo?",
+          "correcta": "Verde",
+          "incorrectas": ["Violeta", "Naranja", "Marrón"]
+        },
+        {
+          "texto": "¿En qué ciudad está el museo del Louvre?",
+          "correcta": "París",
+          "incorrectas": ["Londres", "Roma", "Madrid"]
+        },
+        {
+          "texto": "¿Cómo se llama este monumento?",
+          "imagen": "/assets/imagenes/taj-mahal.jpg",
+          "correcta": "Taj Mahal",
+          "incorrectas": ["Alhambra", "Mezquita Azul", "Angkor Wat"]
+        },
+        {
+          "texto": "¿Qué poeta chileno ganó el Nobel de Literatura en 1971?",
+          "correcta": "Pablo Neruda",
+          "incorrectas": [
+            "Gabriela Mistral",
+            "Vicente Huidobro",
+            "Nicanor Parra"
+          ]
+        },
+        {
+          "texto": "¿Quién pintó «El grito»?",
+          "correcta": "Edvard Munch",
+          "incorrectas": ["Gustav Klimt", "Egon Schiele", "Kandinsky"]
+        },
+        {
+          "texto": "¿Quién pintó «Las meninas»?",
+          "correcta": "Velázquez",
+          "incorrectas": ["Goya", "El Greco", "Murillo"]
+        },
+        {
+          "texto": "¿Qué escritor argentino escribió «El Aleph»?",
+          "correcta": "Jorge Luis Borges",
+          "incorrectas": ["Ernesto Sabato", "Bioy Casares", "Roberto Arlt"]
+        },
+        {
+          "texto": "¿A qué movimiento artístico perteneció Salvador Dalí?",
+          "correcta": "Surrealismo",
+          "incorrectas": ["Cubismo", "Impresionismo", "Expresionismo"]
+        },
+        {
+          "texto": "¿Quién escribió «La Odisea»?",
+          "correcta": "Homero",
+          "incorrectas": ["Virgilio", "Sófocles", "Platón"]
+        },
+        {
+          "texto": "¿Qué pintor impresionista pintó la serie de los «Nenúfares»?",
+          "correcta": "Claude Monet",
+          "incorrectas": ["Renoir", "Degas", "Manet"]
+        },
+        {
+          "texto": "¿Qué muralista pintó la historia de México en el Palacio Nacional?",
+          "correcta": "Diego Rivera",
+          "incorrectas": [
+            "Clemente Orozco",
+            "Rufino Tamayo",
+            "Alfaro Siqueiros"
+          ]
+        },
+        {
+          "texto": "¿A qué estilo arquitectónico pertenece esta catedral?",
+          "imagen": "/assets/imagenes/catedral-toledo.jpg",
+          "correcta": "Gótico",
+          "incorrectas": ["Románico", "Barroco", "Neoclásico"]
+        },
+        {
+          "texto": "¿En qué museo se exhibe «El jardín de las delicias», de El Bosco?",
+          "correcta": "Museo del Prado",
+          "incorrectas": [
+            "Museo del Louvre",
+            "Galería Uffizi",
+            "Museo del Hermitage"
+          ]
+        },
+        {
+          "texto": "¿Quién escribió «En busca del tiempo perdido»?",
+          "correcta": "Marcel Proust",
+          "incorrectas": ["Gustave Flaubert", "Victor Hugo", "Honoré de Balzac"]
+        },
+        {
+          "texto": "¿Qué escultor creó «El pensador»?",
+          "correcta": "Auguste Rodin",
+          "incorrectas": [
+            "Gian Lorenzo Bernini",
+            "Antonio Canova",
+            "Constantin Brancusi"
+          ]
+        }
+      ]
+    },
+    {
+      "nombre": "Entretenimiento",
+      "color": "#f453b0",
+      "icono": "🍿",
+      "preguntas": [
+        {
+          "texto": "¿Cómo se llama el muñeco de madera al que le crece la nariz?",
+          "correcta": "Pinocho",
+          "incorrectas": ["Geppetto", "Peter Pan", "Aladino"]
+        },
+        {
+          "texto": "¿Qué banda británica grabó el álbum «Abbey Road»?",
+          "correcta": "The Beatles",
+          "incorrectas": ["The Rolling Stones", "Queen", "Pink Floyd"]
+        },
+        {
+          "texto": "¿Qué cantante grabó «Hips Don't Lie» y «Waka Waka»?",
+          "correcta": "Shakira",
+          "incorrectas": ["Thalía", "Paulina Rubio", "Karol G"]
+        },
+        {
+          "texto": "¿Quién compuso «Las cuatro estaciones»?",
+          "correcta": "Vivaldi",
+          "incorrectas": ["Mozart", "Bach", "Beethoven"]
+        },
+        {
+          "texto": "¿En qué año se estrenó la primera película de «Star Wars»?",
+          "correcta": "1977",
+          "incorrectas": ["1975", "1980", "1983"]
+        },
+        {
+          "texto": "¿Qué personaje de cuento pierde un zapato de cristal en un baile?",
+          "correcta": "Cenicienta",
+          "incorrectas": ["Blancanieves", "Rapunzel", "Bella Durmiente"]
+        },
+        {
+          "texto": "¿Qué superhéroe es en realidad Bruce Wayne?",
+          "correcta": "Batman",
+          "incorrectas": ["Superman", "Spider-Man", "Iron Man"]
+        },
+        {
+          "texto": "¿En qué juego de mesa hay piezas llamadas alfil y torre?",
+          "correcta": "Ajedrez",
+          "incorrectas": ["Damas", "Backgammon", "Go"]
+        },
+        {
+          "texto": "¿Qué joven mago tiene una cicatriz con forma de rayo?",
+          "correcta": "Harry Potter",
+          "incorrectas": ["Gandalf", "Merlín", "Doctor Strange"]
+        },
+        {
+          "texto": "¿Qué personaje de videojuegos rescata a la princesa Peach?",
+          "correcta": "Mario",
+          "incorrectas": ["Link", "Sonic", "Pac-Man"]
+        },
+        {
+          "texto": "¿Qué personaje de la televisión vivía en un barril?",
+          "correcta": "El Chavo",
+          "incorrectas": ["Don Ramón", "Quico", "El Chapulín"]
+        },
+        {
+          "texto": "¿Cuántas cuerdas tiene un violín?",
+          "correcta": "4",
+          "incorrectas": ["3", "5", "6"]
+        },
+        {
+          "texto": "¿Qué instrumento es este?",
+          "imagen": "/assets/imagenes/guitarra.jpg",
+          "correcta": "Guitarra",
+          "incorrectas": ["Violín", "Banjo", "Arpa"]
+        },
+        {
+          "texto": "¿Qué cantante es conocido como «el Rey del Pop»?",
+          "correcta": "Michael Jackson",
+          "incorrectas": ["Elvis Presley", "Prince", "Freddie Mercury"]
+        },
+        {
+          "texto": "¿Qué género musical nació en el Río de la Plata a fines del siglo XIX?",
+          "correcta": "Tango",
+          "incorrectas": ["Bolero", "Samba", "Cumbia"]
+        },
+        {
+          "texto": "¿En qué país nació la cumbia?",
+          "correcta": "Colombia",
+          "incorrectas": ["México", "Perú", "Venezuela"]
+        },
+        {
+          "texto": "¿Quién dirigió la película «Tiburón» (1975)?",
+          "correcta": "Steven Spielberg",
+          "incorrectas": ["George Lucas", "Martin Scorsese", "Ridley Scott"]
+        },
+        {
+          "texto": "¿Qué banda británica lideraba Freddie Mercury?",
+          "correcta": "Queen",
+          "incorrectas": ["The Rolling Stones", "Led Zeppelin", "The Who"]
+        },
+        {
+          "texto": "¿Qué compositor siguió componiendo aun después de quedarse sordo?",
+          "correcta": "Beethoven",
+          "incorrectas": ["Mozart", "Chopin", "Bach"]
+        },
+        {
+          "texto": "¿Qué escritor creó al detective Sherlock Holmes?",
+          "correcta": "Arthur Conan Doyle",
+          "incorrectas": [
+            "Agatha Christie",
+            "Edgar Allan Poe",
+            "Charles Dickens"
+          ]
+        },
+        {
+          "texto": "¿Qué cantante cubana es conocida como «la Reina de la Salsa»?",
+          "correcta": "Celia Cruz",
+          "incorrectas": ["Gloria Estefan", "La Lupe", "Olga Tañón"]
+        },
+        {
+          "texto": "¿A qué instrumento pertenecen estas cuerdas?",
+          "imagen": "/assets/imagenes/piano.jpg",
+          "correcta": "Piano",
+          "incorrectas": ["Arpa", "Violonchelo", "Guitarra"]
+        },
+        {
+          "texto": "¿Qué película ganó el primer Óscar a la mejor película animada?",
+          "correcta": "Shrek",
+          "incorrectas": ["Monsters, Inc.", "Toy Story 2", "Jimmy Neutron"]
+        },
+        {
+          "texto": "¿En qué año se estrenó la serie «Los Simpson»?",
+          "correcta": "1989",
+          "incorrectas": ["1985", "1993", "1996"]
+        },
+        {
+          "texto": "¿Cuál fue el primer largometraje con diálogos sincronizados?",
+          "correcta": "El cantante de jazz",
+          "incorrectas": ["Metrópolis", "Nosferatu", "Tiempos modernos"]
+        }
+      ]
+    }
+  ]
+}
