@@ -4,7 +4,7 @@ Aplicación web para crear un Preguntados a medida, desarrollada como proyecto p
 
 La aplicación, implementada en Svelte y TypeScript, no requiere backend: se ejecuta en el navegador, almacena los paquetes de juego con IndexedDB y permite compartirlos como archivos. Se despliega en Vercel.
 
-**[Jugar en línea](URL_DE_LA_APP)**
+**[Jugar en línea](https://pregunta-vos.vercel.app/)**
 
 <p align="center">
   <img src="docs/capturas/inicio.png" alt="Pantalla de inicio" width="240">
